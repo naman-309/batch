@@ -3,26 +3,88 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>demo</title>
+    <title>CSS Width Demo (Basic)</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f4f6f9;
+        }
+
+        h2 {
+            margin-top: 25px;
+            color: #222;
+        }
+
+        /* 1. Default Div: Bina width diye poori jagah leta hai */
+        .default-box {
+            background-color: #ffcccc;
+            border: 2px solid #cc0000;
+            padding: 15px;
+        }
+
+        /* 2. Fixed Width: Pixels (px) mein fix size */
+        .fixed-box {
+            width: 300px;
+            background-color: #cce5ff;
+            border: 2px solid #004085;
+            padding: 15px;
+        }
+
+        /* 3. Percentage Width: Parent box ke hisaab se */
+        .parent-box {
+            width: 600px;
+            background-color: #e2e3e5;
+            border: 2px dashed #555;
+            padding: 15px;
+        }
+
+        .child-box {
+            width: 50%;
+            /* Parent (600px) ka aadha = 300px */
+            background-color: #d4edda;
+            border: 2px solid #155724;
+            padding: 15px;
+            margin-top: 10px;
+        }
+
+        /* 4. Max-Width: Limit set karne ke liye */
+        .max-box {
+            max-width: 500px;
+            background-color: #fff3cd;
+            border: 2px solid #856404;
+            padding: 15px;
+        }
+    </style>
 </head>
-<style>
-    .box {
-        border: 1px solid red;
-        width: 60px;
-        height: 30px;
-    }
-</style>
 
 <body>
 
+    <h1>CSS Width Property</h1>
 
+    <h2>1. Default Box (No Width)</h2>
+    <div class="default-box">
+        Maine koi width set nahi ki hai, isliye main left se right tak poori jagah le raha hoon.
+    </div>
 
-    <div class="box">interinfo Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis fugiat doloribus
-        voluptatibus, nostrum molestiae magni, earum dolore tempora quia consequuntur, cum quae? Deleniti dolorum
-        molestiae ducimus quia ratione unde voluptatibus!</div>
+    <h2>2. Fixed Width (300px)</h2>
+    <div class="fixed-box">
+        Meri width 300px fixed hai. Screen chhoti ya badi karne par bhi mera size nahi badlega.
+    </div>
 
+    <h2>3. Percentage Width (50%)</h2>
+    <div class="parent-box">
+        Main Parent Box hoon (Meri width 600px hai)
+        <div class="child-box">
+            Main Child Box hoon (Meri width 50% hai, yani 300px)
+        </div>
+    </div>
 
+    <h2>4. Max-Width (500px)</h2>
+    <div class="max-box">
+        Meri maximum width 500px hai. Badi screen par main 500px ka rahunga, lekin browser window chhoti karne par main
+        bhi chhota ho jaunga.
+    </div>
 
 </body>
 

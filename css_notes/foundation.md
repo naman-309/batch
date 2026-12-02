@@ -523,7 +523,6 @@ p {
     font-size: 16px;
 }
 
-
 What You Will Learn:
 
 CSS selectors

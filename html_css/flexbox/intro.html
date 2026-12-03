@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+</head>
+
+<style>
+    .box-items {
+        background-color: aqua;
+        height: 50px;
+        width: 50px;
+        border: 2px solid red;
+        margin: 5px;
+
+    }
+
+    .box {
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: row;
+        border: 2px solid black;
+        height: 80vh;
+
+    }
+
+    p {
+        color: rgb(109, 25, 25);
+        text-align: center;
+        font-family: 'Courier New', Courier, monospace;
+    }
+</style>
+
+<body>
+
+    <section>
+        <div class="box">
+            <div class="box-items">
+                <p>one</p>
+            </div>
+            <div class="box-items">two</div>
+            <div class="box-items">three</div>
+            <div class="box-items">four</div>
+
+        </div>
+    </section>
+
+</body>
+
+</html>

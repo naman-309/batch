@@ -9,21 +9,47 @@
 
 
 <style>
-    .box {
+    .parent {
         border: 1px solid red;
+        /* by  df  all sare box horiztl */
+        display: flex;
+        /* flex-direction: row; */
+        flex-direction: column-reverse;
+
+    }
+
+    .box {
+        border: 1px solid black;
     }
 </style>
 
 <body>
+    <!-- called parent container or flex -->
+    <div class="parent">
 
 
 
-    <div class="box  box1"> This is first box </div>
-    <div class="box box2"> This is second box </div>
-    <div class="box box3"> This is third box </div>
+        <div class="box">box 1</div>
+        <div class="box">box 2</div>
+        <div class="box">box 3</div>
+    </div>
+
+
 
 
 
 </body>
 
 </html>
+
+
+<!--  FLEX DIRECTION 
+row – Left to right
+column – Top to bottom
+row-reverse – Right to left
+column-reverse – Bottom to top
+ -->
+
+<!--  JUSTIFIED CONTENT 
+   
+ -->
